@@ -78,3 +78,7 @@ Validate bounded `limit` and cursor values, verify the caller's project membersh
 - A real application depends on consistent boundaries and access rules, not only controllers.
 - Test unauthorized paths as carefully as successful paths.
 - Operational documentation is part of a complete backend project.
+
+## References
+
+- [NestJS documentation](https://docs.nestjs.com/); [NestJS controllers](https://docs.nestjs.com/controllers); [NestJS providers](https://docs.nestjs.com/providers)

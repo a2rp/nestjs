@@ -54,3 +54,7 @@ Compare the actual authorization header/cookie in staging without exposing its v
 - Diagnose by boundary and reproduce the smallest failure.
 - Check runtime metadata, module wiring, configuration, and versions.
 - Convert fixed defects into regression tests.
+
+## References
+
+- [NestJS documentation](https://docs.nestjs.com/); [NestJS fundamentals](https://docs.nestjs.com/first-steps)
