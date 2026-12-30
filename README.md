@@ -24,85 +24,85 @@ Basic command-line use and familiarity with JavaScript are helpful. TypeScript i
 
 ## Chapters
 
-- [Chapter 001: Introduction to NestJS and Server-Side Apps](chapters/001-introduction-to-nestjs.md)
+- [Chapter 001: Introduction to NestJS and Server-Side Apps](notes/001-introduction-to-nestjs.md)
 
-- [Chapter 002: Install Node.js and the Nest CLI](chapters/002-installation-and-nest-cli.md)
+- [Chapter 002: Install Node.js and the Nest CLI](notes/002-installation-and-nest-cli.md)
 
-- [Chapter 003: Project Structure and Application Bootstrap](chapters/003-project-structure-and-bootstrap.md)
+- [Chapter 003: Project Structure and Application Bootstrap](notes/003-project-structure-and-bootstrap.md)
 
-- [Chapter 004: Modules and Feature Organization](chapters/004-modules-and-feature-organization.md)
+- [Chapter 004: Modules and Feature Organization](notes/004-modules-and-feature-organization.md)
 
-- [Chapter 005: Controllers and HTTP Routes](chapters/005-controllers-and-http-routes.md)
+- [Chapter 005: Controllers and HTTP Routes](notes/005-controllers-and-http-routes.md)
 
-- [Chapter 006: Providers and Dependency Injection](chapters/006-providers-and-dependency-injection.md)
+- [Chapter 006: Providers and Dependency Injection](notes/006-providers-and-dependency-injection.md)
 
-- [Chapter 007: Route Parameters, Query Values, and Request Bodies](chapters/007-route-parameters-queries-and-bodies.md)
+- [Chapter 007: Route Parameters, Query Values, and Request Bodies](notes/007-route-parameters-queries-and-bodies.md)
 
-- [Chapter 008: DTOs, Validation, and Transformation](chapters/008-dtos-validation-and-transformation.md)
+- [Chapter 008: DTOs, Validation, and Transformation](notes/008-dtos-validation-and-transformation.md)
 
-- [Chapter 009: Pipes and Custom Validation](chapters/009-pipes-and-custom-validation.md)
+- [Chapter 009: Pipes and Custom Validation](notes/009-pipes-and-custom-validation.md)
 
-- [Chapter 010: Exceptions and Error Responses](chapters/010-exceptions-and-error-responses.md)
+- [Chapter 010: Exceptions and Error Responses](notes/010-exceptions-and-error-responses.md)
 
-- [Chapter 011: The NestJS Request Lifecycle](chapters/011-request-lifecycle.md)
+- [Chapter 011: The NestJS Request Lifecycle](notes/011-request-lifecycle.md)
 
-- [Chapter 012: Middleware and Request Logging](chapters/012-middleware.md)
+- [Chapter 012: Middleware and Request Logging](notes/012-middleware.md)
 
-- [Chapter 013: Guards and Route Protection](chapters/013-guards-and-route-protection.md)
+- [Chapter 013: Guards and Route Protection](notes/013-guards-and-route-protection.md)
 
-- [Chapter 014: Authentication and JWT](chapters/014-authentication-and-jwt.md)
+- [Chapter 014: Authentication and JWT](notes/014-authentication-and-jwt.md)
 
-- [Chapter 015: Authorization, Roles, and Policies](chapters/015-authorization-roles-and-policies.md)
+- [Chapter 015: Authorization, Roles, and Policies](notes/015-authorization-roles-and-policies.md)
 
-- [Chapter 016: Custom Decorators and Execution Context](chapters/016-custom-decorators-and-execution-context.md)
+- [Chapter 016: Custom Decorators and Execution Context](notes/016-custom-decorators-and-execution-context.md)
 
-- [Chapter 017: Interceptors and Response Serialization](chapters/017-interceptors-and-serialization.md)
+- [Chapter 017: Interceptors and Response Serialization](notes/017-interceptors-and-serialization.md)
 
-- [Chapter 018: Configuration and Environment Variables](chapters/018-configuration-and-environment-variables.md)
+- [Chapter 018: Configuration and Environment Variables](notes/018-configuration-and-environment-variables.md)
 
-- [Chapter 019: REST API Design, Versioning, and Webhooks](chapters/019-rest-api-design-versioning-and-webhooks.md)
+- [Chapter 019: REST API Design, Versioning, and Webhooks](notes/019-rest-api-design-versioning-and-webhooks.md)
 
-- [Chapter 020: OpenAPI and Swagger Documentation](chapters/020-openapi-and-swagger.md)
+- [Chapter 020: OpenAPI and Swagger Documentation](notes/020-openapi-and-swagger.md)
 
-- [Chapter 021: Database Fundamentals and TypeORM](chapters/021-database-fundamentals-and-typeorm.md)
+- [Chapter 021: Database Fundamentals and TypeORM](notes/021-database-fundamentals-and-typeorm.md)
 
-- [Chapter 022: MongoDB and Mongoose](chapters/022-mongodb-and-mongoose.md)
+- [Chapter 022: MongoDB and Mongoose](notes/022-mongodb-and-mongoose.md)
 
-- [Chapter 023: Prisma and Choosing a Data Access Layer](chapters/023-prisma-and-data-access-choices.md)
+- [Chapter 023: Prisma and Choosing a Data Access Layer](notes/023-prisma-and-data-access-choices.md)
 
-- [Chapter 024: Caching and Cache Invalidation](chapters/024-caching-and-cache-invalidation.md)
+- [Chapter 024: Caching and Cache Invalidation](notes/024-caching-and-cache-invalidation.md)
 
-- [Chapter 025: Events and Task Scheduling](chapters/025-events-and-task-scheduling.md)
+- [Chapter 025: Events and Task Scheduling](notes/025-events-and-task-scheduling.md)
 
-- [Chapter 026: Background Jobs and Queues](chapters/026-background-jobs-and-queues.md)
+- [Chapter 026: Background Jobs and Queues](notes/026-background-jobs-and-queues.md)
 
-- [Chapter 027: File Uploads, Streaming, and Storage](chapters/027-file-uploads-and-storage.md)
+- [Chapter 027: File Uploads, Streaming, and Storage](notes/027-file-uploads-and-storage.md)
 
-- [Chapter 028: Security: CORS, CSRF, Headers, and Rate Limits](chapters/028-security-cors-csrf-and-rate-limits.md)
+- [Chapter 028: Security: CORS, CSRF, Headers, and Rate Limits](notes/028-security-cors-csrf-and-rate-limits.md)
 
-- [Chapter 029: Testing Modules, Providers, and Endpoints](chapters/029-testing-modules-and-endpoints.md)
+- [Chapter 029: Testing Modules, Providers, and Endpoints](notes/029-testing-modules-and-endpoints.md)
 
-- [Chapter 030: GraphQL and Resolvers](chapters/030-graphql-and-resolvers.md)
+- [Chapter 030: GraphQL and Resolvers](notes/030-graphql-and-resolvers.md)
 
-- [Chapter 031: WebSockets and Gateways](chapters/031-websockets-and-gateways.md)
+- [Chapter 031: WebSockets and Gateways](notes/031-websockets-and-gateways.md)
 
-- [Chapter 032: Microservices and Transporters](chapters/032-microservices-and-transporters.md)
+- [Chapter 032: Microservices and Transporters](notes/032-microservices-and-transporters.md)
 
-- [Chapter 033: Custom Providers, Dynamic Modules, and Scopes](chapters/033-custom-providers-dynamic-modules-and-scopes.md)
+- [Chapter 033: Custom Providers, Dynamic Modules, and Scopes](notes/033-custom-providers-dynamic-modules-and-scopes.md)
 
-- [Chapter 034: Lifecycle Hooks, Logging, and Graceful Shutdown](chapters/034-lifecycle-logging-and-shutdown.md)
+- [Chapter 034: Lifecycle Hooks, Logging, and Graceful Shutdown](notes/034-lifecycle-logging-and-shutdown.md)
 
-- [Chapter 035: Observability, Health Checks, and Resilience](chapters/035-observability-health-and-resilience.md)
+- [Chapter 035: Observability, Health Checks, and Resilience](notes/035-observability-health-and-resilience.md)
 
-- [Chapter 036: Performance and Production Deployment](chapters/036-performance-and-production-deployment.md)
+- [Chapter 036: Performance and Production Deployment](notes/036-performance-and-production-deployment.md)
 
-- [Chapter 037: HTTP Client, Email, and Internationalization](chapters/037-http-client-email-and-internationalization.md)
+- [Chapter 037: HTTP Client, Email, and Internationalization](notes/037-http-client-email-and-internationalization.md)
 
-- [Chapter 038: Capstone: Build a Task Management API](chapters/038-capstone-task-management-api.md)
+- [Chapter 038: Capstone: Build a Task Management API](notes/038-capstone-task-management-api.md)
 
-- [Chapter 039: Troubleshooting and Common Mistakes](chapters/039-troubleshooting-and-common-mistakes.md)
+- [Chapter 039: Troubleshooting and Common Mistakes](notes/039-troubleshooting-and-common-mistakes.md)
 
-- [Chapter 040: Glossary and Further Learning](chapters/040-glossary-and-further-learning.md)
+- [Chapter 040: Glossary and Further Learning](notes/040-glossary-and-further-learning.md)
 
 ## Topic map
 
